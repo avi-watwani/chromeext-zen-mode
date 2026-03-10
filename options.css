@@ -1,0 +1,113 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #343a40;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 600px;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 24px 32px;
+}
+
+h1, h2 {
+  color: #212529;
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 24px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 18px;
+}
+
+p {
+  color: #6c757d;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+textarea, input[type="time"], input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  background-color: #f1f3f5;
+  transition: all 0.2s ease;
+}
+
+textarea:focus, input[type="time"]:focus, input[type="text"]:focus {
+  outline: none;
+  border-color: #4080FF;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(64, 128, 255, 0.2);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+  max-width: 100%;
+}
+
+#save-button {
+  display: inline-block;
+  width: auto;
+  margin-top: 10px;
+  padding: 12px 24px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#save-button:hover {
+  background-color: #0b7dda;
+}
+
+#status-message {
+  text-align: center;
+  color: #28a745;
+  font-weight: 500;
+  height: 20px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e9ecef;
+  margin: 24px 0;
+}
+
+/* Pro Features Styling */
+#pro-features-container {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out, margin-top 0.5s ease-in-out;
+  margin-top: 0;
+}
+
+#pro-toggle:checked + #pro-features-container {
+  max-height: 500px; /* Adjust as needed */
+  opacity: 1;
+  margin-top: 16px;
+}
+

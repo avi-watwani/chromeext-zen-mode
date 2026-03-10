@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Zen Mode",
+  "version": "1.0",
+  "description": "Block distracting websites to stay focused.",
+  "permissions": ["storage", "tabs", "webNavigation", "alarms", "notifications"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'sha256-rX7YhdYPx5P8LJVC/yMHj7RI9zst/Z5KqVQ99AW0e9E='"
+  }
+}

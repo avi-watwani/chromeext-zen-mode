@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Site Blocked</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f0f2f5;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    .container {
+      max-width: 500px;
+      padding: 40px;
+      background-color: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h1 {
+      font-size: 24px;
+      color: #1c1e21;
+    }
+    p {
+      font-size: 16px;
+    }
+    strong {
+      color: #e0284f;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #1877f2;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    .button:hover {
+      background-color: #166fe5;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Focus is key.</h1>
+    <p id="custom-message" class="custom-message"></p>
+    <p>The website <strong><span id="blocked-site"></span></strong> has been blocked by Zen Mode.</p>
+    <p>Stay on track and get your work done!</p>
+    <a href="javascript:history.back()" class="button">Go Back</a>
+  </div>
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const site = urlParams.get('site');
+    const customMessage = urlParams.get('customMessage');
+
+    if (site) {
+      document.getElementById('blocked-site').textContent = site;
+    }
+    if (customMessage) {
+      const customMessageEl = document.getElementById('custom-message');
+      customMessageEl.textContent = customMessage;
+    }
+  </script>
+</body>
+</html>

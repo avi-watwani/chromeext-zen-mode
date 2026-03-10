@@ -1,0 +1,8 @@
+The Chrome Web Store requires at least one screenshot of your extension in action. The ideal size is 1280x800 pixels.
+
+Please take the following screenshots and place them in this directory:
+
+1.  **Popup Window:** A screenshot of the main Pomodoro timer UI in the popup window.
+2.  **Options Page:** A screenshot showing the options page, including the blocklist and the "Pro" feature settings.
+3.  **Blocked Page:** A screenshot of the page a user sees when they try to access a blocked site (e.g., twitter.com) while Zen Mode is active.
+4.  **(Optional) Notification:** A screenshot of the desktop notification that appears when a cycle ends.

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Zen Mode Options</title>
+  <link rel="stylesheet" type="text/css" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Zen Mode Options</h1>
+    
+    <h2>Blocked Websites</h2>
+    <p>Enter one website domain per line (e.g., twitter.com).</p>
+    <textarea id="blocked-sites" rows="10" cols="40"></textarea>
+    <br>
+    <button id="save-button">Save</button>
+    <p id="status-message"></p>
+
+    <hr>
+
+    <h2>Pro Features</h2>
+    <label>
+      <input type="checkbox" id="pro-toggle">
+      Enable Pro Features (Simulated)
+    </label>
+
+    <div id="pro-features-container">
+      <h3>Scheduling</h3>
+      <p>Only block sites between these times:</p>
+      <label>From: <input type="time" id="schedule-from"></label>
+      <label>To: <input type="time" id="schedule-to"></label>
+
+      <h3>Custom Block Page</h3>
+      <p>Show a custom message on the blocked page:</p>
+      <input type="text" id="custom-message" placeholder="e.g., Get back to work!">
+    </div>
+
+    <hr>
+
+    <h3>Pomodoro Timer</h3>
+    <label>
+      <input type="checkbox" id="pomodoro-toggle">
+      Enable Pomodoro Timer
+    </label>
+    <div id="pomodoro-container">
+        <p>Set the duration for work and break cycles (in minutes):</p>
+        <label>Work: <input type="number" id="work-duration" min="1" max="120"></label>
+        <label>Break: <input type="number" id="break-duration" min="1" max="60"></label>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

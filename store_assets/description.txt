@@ -1,0 +1,24 @@
+**Boost Your Productivity with Zen Mode: The Ultimate Focus Companion**
+
+Tired of digital distractions derailing your workflow? Reclaim your focus and conquer your to-do list with Zen Mode, the all-in-one productivity extension designed to keep you on task.
+
+Zen Mode combines a powerful website blocker with a fully-featured Pomodoro timer, creating the perfect environment for deep work and focused sessions.
+
+**KEY FEATURES:**
+
+*   **Customizable Website Blocker:** Create your own list of distracting websites. When Zen Mode is active, those sites are completely inaccessible, keeping you away from social media, news, and other time-wasting rabbit holes.
+*   **Integrated Pomodoro Timer:** Utilize the popular time management technique right from your browser!
+    *   **Work/Break Cycles:** Alternate between focused work sessions and rejuvenating breaks.
+    *   **Desktop Notifications:** Get timely alerts when it's time to switch between work and break cycles.
+    *   **Customizable Timers:** Easily set the duration of your work and break periods to fit your personal workflow.
+*   **Persistent Timer Badge:** Always know how much time is left in your current cycle with a quick glance at the extension icon in your toolbar.
+*   **Clean, Modern, and User-Friendly Interface:** Zen Mode is designed to be intuitive and beautiful, getting out of your way so you can get to work.
+
+**PRO FEATURES (SIMULATED):**
+
+*   **Scheduling:** Set a daily schedule to automatically activate Zen Mode during your core work hours.
+*   **Custom Block Pages:** Personalize the message you see when you try to access a blocked site.
+
+Whether you're a student, a developer, a writer, or anyone who needs to focus in a world full of digital noise, Zen Mode is your key to enhanced productivity and achieving your goals.
+
+Install Zen Mode today and transform the way you work!
